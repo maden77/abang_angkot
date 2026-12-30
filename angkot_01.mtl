@@ -1,0 +1,54 @@
+newmtl BlueBody
+Kd 0.055 0.647 0.914
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl YellowStripe
+Kd 0.980 0.800 0.082
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl RoofLight
+Kd 0.878 0.949 0.996
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl Glass
+Kd 0.080 0.160 0.280
+Ks 0.700 0.700 0.700
+Ns 40.0
+d 1.0
+
+newmtl Tire
+Kd 0.100 0.110 0.130
+Ks 0.100 0.100 0.100
+Ns 40.0
+d 1.0
+
+newmtl Rim
+Kd 0.750 0.780 0.820
+Ks 0.600 0.600 0.600
+Ns 40.0
+d 1.0
+
+newmtl Headlight
+Kd 1.000 0.950 0.550
+Ks 0.800 0.800 0.800
+Ns 40.0
+d 1.0
+
+newmtl Taillight
+Kd 0.930 0.180 0.220
+Ks 0.600 0.600 0.600
+Ns 40.0
+d 1.0
+
+newmtl Bumper
+Kd 0.200 0.240 0.290
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
