@@ -33,6 +33,9 @@ Prasyarat: JDK 17, Android SDK Platform 34, Build-Tools 34.0.0, Gradle 8.7.
 
 Output: `app/build/outputs/apk/debug/app-debug.apk` (minSdk 24 / Android 7.0+).
 
+## Build otomatis (GitHub Actions)
+Setiap push ke `main` yang menyentuh `android/**` atau file workflow ini otomatis menjalankan `.github/workflows/android.yml` tanpa dispatch manual. Workflow mem-build `assembleDebug` dan mengunggah artifact `app-debug-apk`.
+
 Pasang ke HP/emulator:
 
 ```bash
