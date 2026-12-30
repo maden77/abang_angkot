@@ -1,0 +1,30 @@
+newmtl Asphalt
+Kd 0.200 0.240 0.300
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl Sidewalk
+Kd 0.780 0.810 0.850
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl YellowLine
+Kd 0.980 0.800 0.080
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl WhiteLine
+Kd 0.960 0.980 1.000
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
+newmtl Grass
+Kd 0.130 0.540 0.250
+Ks 0.250 0.250 0.250
+Ns 40.0
+d 1.0
+
